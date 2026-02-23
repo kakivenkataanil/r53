@@ -34,9 +34,9 @@ variable "instance_type" {
 }
 
 
-variable "ami_id" {
-  default = "ami-0220d79f3f480ecf5"
-}
+# variable "ami_id" {
+#   default = "ami-0220d79f3f480ecf5"
+# }
 
 variable "instance_name" {
   type    = list(string)
@@ -48,6 +48,10 @@ variable "project" {
   default = "garuda"
 }
 
-variable "domain_name" {
-  default = "practice-garuda.com"
+# variable "domain_name" {
+#   default = "practice-garuda.com"
+# }
+
+variable "environment" {
+  default = "prod"
 }
